@@ -1,6 +1,6 @@
 # Claude Code token check
 
-See where your Claude Code tokens actually go. Open the page, pick your `~/.claude/projects` folder, and it reads the session logs **in your browser**. Nothing is uploaded: the page makes no network requests (check `index.html`, it's one file).
+See where your Claude Code tokens actually go. Open the page, pick your `~/.claude/projects` folder, and it reads the session logs **in your browser**. Your logs are never uploaded: `index.html` here makes no network requests (it's one file, check it). The live site adds one optional box at the end where you can type a line of feedback, and only that typed line is sent.
 
 **Live:** https://cc-token-check.musunsai.workers.dev/?from=gh-tc
 
